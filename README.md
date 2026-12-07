@@ -33,7 +33,7 @@ Electronics Designer!
 
 <!--- 👨‍💻 Major working on [Project Myssa](https://myssa.io)-->
 
-- 👨‍💻 Major working on [BusinessOS Project](https://business.myssa.io) & AI projects
+- 👨‍💻 Major working on [BusinessOS Project](https://business.myssa.io) & other AI projects
 
 - 👨‍💻 You can view my projects through [linktree](https://linktr.ee/mussacharles60), [instagram](https://instagram.com/mussacharles60) or [facebook](https://facebook.com/mussacharles60) 
 
